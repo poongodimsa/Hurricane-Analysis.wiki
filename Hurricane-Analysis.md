@@ -109,7 +109,7 @@ We then check if area exists as a key in our new dictionary, and if not, initial
 If area does exist as a key, the count value is increased by 1.
 
 This task can also be completed with Python’s defaultdict object. Check out the defaultdict documentation here.
--------------------------------------------------
+
 6.
 Write a function that finds the area affected by the most hurricanes, and how often it was hit.
 
